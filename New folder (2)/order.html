@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Place Order | ALIF Skin Care</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4fbfb;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #008080;
+            padding: 18px;
+            color: white;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 26px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,.12);
+        }
+
+        h2 {
+            color: #008080;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 4px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 8px;
+            border: 1px solid #cccccc;
+        }
+
+        textarea {
+            height: 80px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #008080;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #005f5f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 12px;
+            background: #008080;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>ALIF Skin Care – Confirm Order</header>
+
+<div class="container">
+
+    <h2>Order Details</h2>
+
+    <form id="orderForm">
+
+        <label>Product Selected</label>
+        <input type="text" id="productName" name="productName" readonly>
+
+        <label>Full Name</label>
+        <input type="text" name="name" required placeholder="Enter your name">
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" required placeholder="03xx-xxxxxxx">
+
+        <label>Delivery Address</label>
+        <textarea name="address" required placeholder="House number, street, city"></textarea>
+
+        <label>Quantity</label>
+        <select name="qty" required>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+        </select>
+
+        <button type="submit">Confirm Order</button>
+
+    </form>
+</div>
+
+<footer>© 2025 ALIF Skin Care. All Rights Reserved.</footer>
+
+<script>
+    // Auto fill product name
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("productName").value = params.get("product");
+</script>
+
+</body>
+</html>

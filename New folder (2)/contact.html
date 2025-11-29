@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Contact ALIF Skin Care for support, complaints, or product issues.">
+    <meta name="keywords" content="skincare complaints, delivery complaint Pakistan, ALIF Skin care support">
+    <title>Contact & Complaints | ALIF Skin Care</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9f6f6;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 20px;
+        }
+
+        nav a {
+            margin: 10px;
+            color: #006a6a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            background-color: #ffffff;
+            width: 420px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #bcd7d7;
+        }
+
+        h2 {
+            color: #006a6a;
+        }
+
+        input, textarea, select {
+            width: 95%;
+            padding: 10px;
+            margin: 7px 0;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+        }
+
+        button {
+            background-color: #008080;
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #006666;
+        }
+
+        .note {
+            font-size: 14px;
+            color: #444;
+            background: #f1fafa;
+            padding: 10px;
+            border-radius: 6px;
+            margin-top: 15px;
+            border: 1px solid #c9e9e9;
+        }
+
+        img {
+            margin-top: 10px;
+            border-radius: 700px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact ALIF Skin Care</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="products.html">Products</a> |
+            <a href="tips.html">Skin Tips</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <img src= "C:\Users\user\Desktop\project photos\Gemini_Generated_Image_eamgy0eamgy0eamg.png"alt="Contact ALIF" width="420">
+
+    <p>If you are facing any issues regarding delivery, damaged product, wrong items,
+       or want product information — please submit your complaint below.</p>
+
+    <div class="container">
+        <h2>Submit Your Complaint</h2>
+
+        <form action="#" method="POST" enctype="multipart/form-data">
+            
+            <input type="text" name="name" placeholder="Your Full Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <input type="text" name="order_id" placeholder="Order No. (if applicable)">
+
+            <select name="category" required>
+                <option value="">Select Complaint Category</option>
+                <option>Delivery Delay</option>
+                <option>Wrong Product Received</option>
+                <option>Damaged Product</option>
+                <option>Missing Items</option>
+                <option>Payment / Billing Issue</option>
+                <option>General Inquiry</option>
+            </select>
+
+            <textarea name="message" rows="5" placeholder="Describe the issue in detail" required></textarea>
+
+            <!-- Image upload -->
+            <input type="file" name="photo" accept="image/*">
+
+            <button type="submit">Submit Complaint</button>
+        </form>
+
+        <p class="note">
+            💡 Optional: Attach a clear product photo or screenshot of your order page.
+        </p>
+    </div>
+
+</body>
+</html>
